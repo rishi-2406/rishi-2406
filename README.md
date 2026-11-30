@@ -94,9 +94,6 @@ rishi@nitw:~$ █
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=rishi-2406&hide_border=true&background=0d1117&ring=a855f7&fire=00f7ff&currStreakLabel=00f7ff&sideLabels=a855f7&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" />
 </p>
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=rishi-2406&bg_color=0d1117&color=a855f7&line=00f7ff&point=ffffff&area=true&area_color=6d28d9&hide_border=true&title_color=00f7ff" />
-</p>
 
 <!-- ═══════════════ FOOTER ═══════════════ -->
 <p align="center">
