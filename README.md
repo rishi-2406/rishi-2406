@@ -68,22 +68,6 @@ rishi@nitw:~$ █
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f7ff,100:a855f7&height=3" width="100%" />
 
-<!-- ═══════════════ ACHIEVEMENTS ═══════════════ -->
-<h2 align="center">🏆 achievements</h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/ICPC-Participant-0d1117?style=for-the-badge&logo=icpc&logoColor=white&labelColor=6d28d9" />
-  <img src="https://img.shields.io/badge/Codeforces-Specialist-0d1117?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=03a89e" />
-  <img src="https://img.shields.io/badge/JEE_Main-AIR_3230-0d1117?style=for-the-badge&logoColor=white&labelColor=a855f7" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/ICPC_Amritapuri_2026-Campus_Ambassador-0d1117?style=for-the-badge&labelColor=00a3b4" />
-  <img src="https://img.shields.io/badge/SDC_NITW-Project_Lead-0d1117?style=for-the-badge&logo=github&logoColor=white&labelColor=6d28d9" />
-  <img src="https://img.shields.io/badge/Tech_Events-5%2B_organised-0d1117?style=for-the-badge&labelColor=a855f7" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,100:00f7ff&height=3" width="100%" />
-
 <!-- ═══════════════ STATS ═══════════════ -->
 <h2 align="center">📊 stats</h2>
 
